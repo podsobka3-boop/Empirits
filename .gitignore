@@ -1,0 +1,9 @@
+# Настройки и плагины Obsidian: личные, могут содержать ключи API
+.obsidian/
+.trash/
+
+# Служебные файлы плагина Copilot
+copilot/
+
+.DS_Store
+Thumbs.db
